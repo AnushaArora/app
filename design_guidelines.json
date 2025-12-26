@@ -1,0 +1,170 @@
+{
+  "identity": {
+    "name": "FocusFlow",
+    "archetype": "The Intellectual Sanctuary",
+    "vibe": "Calm, Focused, Serene, Academic, Flow-state",
+    "core_values": [
+      "Clarity over Clutter",
+      "Nature-inspired Focus",
+      "Cognitive Ease"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Libre Baskerville, serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');"
+    ],
+    "scale": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight",
+      "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-normal",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed text-muted-foreground",
+      "caption": "text-sm text-muted-foreground/80 uppercase tracking-widest"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#7C9A92",
+        "foreground": "#FFFFFF",
+        "hover": "#6B8880"
+      },
+      "secondary": {
+        "DEFAULT": "#E8F3F1",
+        "foreground": "#2C332B",
+        "hover": "#D6EBE8"
+      },
+      "accent": {
+        "DEFAULT": "#D4A373",
+        "foreground": "#FFFFFF"
+      },
+      "background": "#FDFCF8",
+      "foreground": "#2C332B",
+      "muted": {
+        "DEFAULT": "#F2F0E9",
+        "foreground": "#6E756D"
+      },
+      "card": {
+        "DEFAULT": "#FFFFFF",
+        "foreground": "#2C332B"
+      },
+      "border": "#E2E0D6"
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #FDFCF8 0%, #E8F3F1 100%)",
+      "glass": "linear-gradient(180deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.4) 100%)",
+      "sage_mesh": "radial-gradient(circle at 50% 50%, rgba(124,154,146,0.15) 0%, transparent 70%)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "0.75rem",
+      "sm": "0.5rem",
+      "lg": "1rem",
+      "full": "9999px"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(44, 51, 43, 0.05)",
+      "hover": "0 10px 25px -5px rgba(44, 51, 43, 0.1)",
+      "glass": "0 8px 32px 0 rgba(31, 38, 135, 0.05)"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-16 md:py-24",
+    "grid_dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "bento_spans": {
+      "hero": "col-span-1 md:col-span-8 row-span-2",
+      "sidebar": "col-span-1 md:col-span-4 row-span-2",
+      "stat": "col-span-1 md:col-span-4",
+      "list": "col-span-1 md:col-span-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-hover transition-all duration-300 rounded-full px-8 py-3 font-medium",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-6 py-2 font-medium",
+      "ghost": "hover:bg-muted text-muted-foreground hover:text-foreground rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "base": "bg-card border border-border/50 rounded-xl shadow-soft p-6",
+      "glass": "bg-white/60 backdrop-blur-md border border-white/20 shadow-glass rounded-xl",
+      "interactive": "group hover:-translate-y-1 hover:shadow-hover transition-all duration-300 cursor-pointer"
+    },
+    "inputs": {
+      "base": "bg-white/50 border-border focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg px-4 py-3 transition-all"
+    }
+  },
+  "image_urls": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1705417272217-490f4511abeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxjYWxtJTIwc3R1ZGVudCUyMHN0dWR5aW5nJTIwbWluaW1hbGlzdCUyMGRlc2t8ZW58MHx8fHwxNzY2NzMyOTQ0fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist wooden desk with laptop",
+      "usage": "Hero section background or side panel"
+    },
+    "auth_panel": {
+      "url": "https://images.unsplash.com/photo-1597521786562-13fa97f26262?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHNhZ2UlMjBncmVlbiUyMGZsdWlkJTIwdGV4dHVyZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY2NzMyOTQ1fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Abstract sage green fluid art",
+      "usage": "Decorative side panel for Login/Signup"
+    },
+    "features": {
+      "focus": "https://images.unsplash.com/photo-1549912300-fc2f0207445d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHxjYWxtJTIwc3R1ZGVudCUyMHN0dWR5aW5nJTIwbWluaW1hbGlzdCUyMGRlc2t8ZW58MHx8fHwxNzY2NzMyOTQ0fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Book and pen on table"
+    }
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.4, "ease": "easeOut" }
+    },
+    "stagger": {
+      "container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      },
+      "item": {
+        "hidden": { "opacity": 0, "y": 10 },
+        "show": { "opacity": 1, "y": 0 }
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Update `tailwind.config.js` to use the specific hex codes in `colors.palette`. Do not rely on default shadcn variables for the primary colors.",
+    "2. FONTS: Add the Google Fonts import to `index.css` immediately.",
+    "3. LAYOUT: Use the 'Bento' grid strategy for the Dashboard. Avoid equal-width columns.",
+    "4. BIONIC VIEW: Create a utility class `.bionic-highlight` that applies `font-bold text-foreground` while the rest of the word is `text-muted-foreground`.",
+    "5. IMAGES: Use the provided Unsplash URLs. Do not use placeholders.",
+    "6. SHADOWS: Use the custom shadow values provided in `visual_enhancers` to achieve the 'floating' feel.",
+    "7. AUTH: The login/signup pages must use a split layout: 50% form (clean, white), 50% decorative image (the sage fluid art).",
+    "8. ONBOARDING: Use a multi-step wizard with 'AnimatePresence' for smooth transitions between steps."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: `transition: all`. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add `.App { text-align: center; }` in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use `sonner` for toasts"
+  ]
+}
